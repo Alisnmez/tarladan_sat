@@ -1,3 +1,5 @@
+![Tarladan Sat — engineering portfolio](docs/portfolio-banner.svg)
+
 # Tarladan Sat — marketplace prototype
 
 **Laravel · PHP · Sanctum · React · TypeScript · Vite**
@@ -50,3 +52,6 @@ npm run dev
 ```
 
 The repository contains framework test and lint/build entry points. End-to-end marketplace transactions and production readiness are not claimed. The setup commands are based on the checked-in package configuration, not a newly executed deployment.
+
+
+[Ali Sönmez — engineering portfolio](https://github.com/Alisnmez/Alisnmez)
